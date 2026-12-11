@@ -4,6 +4,7 @@ Use the shared ITCC PedCanPortal organization for consortium software and techni
 
 | Team | Area |
 | --- | --- |
+| WP1 | Central coordination and project management |
 | WP2 | Secure long-term data storage and archiving |
 | WP3 | Omics pipeline harmonization |
 | WP4 | Metadata harmonization and data linkage |
