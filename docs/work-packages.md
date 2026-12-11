@@ -9,6 +9,8 @@ Use the shared ITCC PedCanPortal organization for consortium software and techni
 | WP3 | Omics pipeline harmonization |
 | WP4 | Metadata harmonization and data linkage |
 | WP5 | Data visualization and sharing |
+| WP6 | Ethical and legal oversight |
+| WP7 | Patient oversight and advocacy |
 
 Each participating work package should nominate a team maintainer. Give contributors write access through the team for the repositories they work on. Review organization-level read permissions before relying on a private repository to limit readership to one work package.
 
